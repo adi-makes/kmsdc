@@ -14,13 +14,13 @@
     "clean": "rm -rf .next .turbo"
   },
   "dependencies": {
-    "@hookform/resolvers": "7.0.6",
+    "@hookform/resolvers": "7.0.10",
     "@kmsdc/api-client": "workspace:*",
     "@kmsdc/config": "workspace:*",
     "@kmsdc/types": "workspace:*",
     "@kmsdc/ui": "workspace:*",
     "@kmsdc/validation": "workspace:*",
-    "lucide-react": "1.72.0",
+    "lucide-react": "1.84.0",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -28,16 +28,16 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.65.0",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.1",
     "@tailwindcss/postcss": "4.3.5",
     "@types/node": "24.19.2",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "eslint": "9.39.5",
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
